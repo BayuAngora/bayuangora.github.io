@@ -53,6 +53,7 @@
 
 ### Course Program  
 [https://informea.org](https://elearning.informea.org)  
+[https://oxford.edu.eu](https://oxford.edu.eu/examinations/)  
 [https://sbs.ox.ac.uk](https://sbs.ox.ac.uk/programmes/online-learning/oxford-said-online-partnerships/unesco/)  
 [https://unesco.org](https://learn.openlearning.unesco.org/learning/course/)  
 [https://unicef.org](https://agora.unicef.org/course/index.php)  
